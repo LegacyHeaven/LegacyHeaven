@@ -21,7 +21,7 @@ More about me: [legacyheaven.dev](https://legacyheaven.dev)
 <div align="center">
 
 <!-- QUOTE:START -->
-> *"There are only two hard things in Computer Science: cache invalidation and naming things. — Phil Karlton"*
+> *"Talk is cheap. Show me the code. — Linus Torvalds"*
 <!-- QUOTE:END -->
 
 </div>
