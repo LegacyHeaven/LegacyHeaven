@@ -21,7 +21,7 @@ More about me: [legacyheaven.dev](https://legacyheaven.dev)
 <div align="center">
 
 <!-- QUOTE:START -->
-> *"Talk is cheap. Show me the code. — Linus Torvalds"*
+> *"Deleted code is debugged code. — Jeff Sickel"*
 <!-- QUOTE:END -->
 
 </div>
