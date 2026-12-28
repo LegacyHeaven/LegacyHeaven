@@ -21,7 +21,7 @@ More about me: [legacyheaven.dev](https://legacyheaven.dev)
 <div align="center">
 
 <!-- QUOTE:START -->
-> *"Deleted code is debugged code. — Jeff Sickel"*
+> *"Premature optimization is the root of all evil. — Donald Knuth"*
 <!-- QUOTE:END -->
 
 </div>
