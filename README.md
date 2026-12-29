@@ -21,7 +21,7 @@ More about me: [legacyheaven.dev](https://legacyheaven.dev)
 <div align="center">
 
 <!-- QUOTE:START -->
-> *"Premature optimization is the root of all evil. — Donald Knuth"*
+> *"The best error message is the one that never shows up. — Thomas Fuchs"*
 <!-- QUOTE:END -->
 
 </div>
