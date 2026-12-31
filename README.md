@@ -21,7 +21,7 @@ More about me: [legacyheaven.dev](https://legacyheaven.dev)
 <div align="center">
 
 <!-- QUOTE:START -->
-> *"Premature optimization is the root of all evil. — Donald Knuth"*
+> *"It's not a bug, it's an undocumented feature."*
 <!-- QUOTE:END -->
 
 </div>
